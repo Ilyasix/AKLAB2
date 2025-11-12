@@ -1,0 +1,4 @@
+/home/ismailov/lab2/cmake/CMakeFiles/calc.dir
+/home/ismailov/lab2/cmake/CMakeFiles/main.dir
+/home/ismailov/lab2/cmake/CMakeFiles/edit_cache.dir
+/home/ismailov/lab2/cmake/CMakeFiles/rebuild_cache.dir
